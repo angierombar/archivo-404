@@ -560,15 +560,22 @@ footer a:focus {
     right: 24px;
     bottom: 24px;
     z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 56px;
     height: 56px;
     background-color: var(--color-accent-dark);
     color: var(--color-text-strong);
     border: 1px solid var(--color-accent);
     border-radius: 50%;
-    font-size: 24px;
-    line-height: 1;
     cursor: pointer;
+}
+
+.chat-flotante svg {
+    width: 30px;
+    height: 30px;
+    fill: currentColor;
 }
 
 .chat-flotante:hover,
